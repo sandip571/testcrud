@@ -1,0 +1,22 @@
+{
+    "name": "sandipmahto/testcrud",
+    "description": "Demo CRUD package for testing",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Sandipmahto\\TestCrud\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.0",
+        "illuminate/support": "^10.0",
+        "illuminate/database": "^10.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Sandipmahto\\TestCrud\\TestCrudServiceProvider"
+            ]
+        }
+    }
+}
