@@ -2,6 +2,7 @@
     "name": "sandipmahto/testcrud",
     "description": "Demo CRUD package for testing",
     "type": "library",
+    "license": "MIT",
     "autoload": {
         "psr-4": {
             "Sandipmahto\\TestCrud\\": "src/"
